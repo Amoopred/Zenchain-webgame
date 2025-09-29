@@ -1,3 +1,4 @@
+/* ====== استایل پیشفرض CRA ====== */
 .App {
   text-align: center;
 }
@@ -29,10 +30,248 @@
 }
 
 @keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* ====== تم نئونی ZenChain ====== */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #000;
+  color: #0ff;
+}
+
+header {
+  background: #111;
+  box-shadow: 0 0 15px #0ff;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.5rem;
+  color: #a6ff00;
+  text-shadow: 0 0 8px #a6ff00;
+}
+
+nav {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+nav button, .wallet-address {
+  background: transparent;
+  border: 1px solid #0ff;
+  color: #0ff;
+  padding: 5px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+nav button:hover {
+  background: #0ff;
+  color: #000;
+}
+
+.wallet-address {
+  font-weight: bold;
+  text-shadow: 0 0 5px #0ff;
+}
+
+/* موجودی مجازی */
+.virtual-balance {
+  color: #a6ff00;
+  font-weight: bold;
+  text-shadow: 0 0 8px #a6ff00, 0 0 16px #0ff;
+  margin-left: 20px;
+}
+
+/* ====== بخش محتوا ====== */
+main {
+  padding: 20px;
+}
+
+/* ====== کامپوننت بازی ها ====== */
+.container {
+  background: #111;
+  border: 1px solid #0ff;
+  box-shadow: 0 0 12px #0ff;
+  border-radius: 10px;
+  padding: 20px;
+  max-width: 500px;
+  margin: auto;
+}
+
+.container h2 {
+  color: #fff;
+  text-shadow: 0 0 5px #fff;
+}
+
+.container button {
+  margin: 5px;
+  padding: 8px 15px;
+  background: transparent;
+  border: 1px solid #a6ff00;
+  color: #a6ff00;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.container button:hover {
+  background: #a6ff00;
+  color: #000;
+}
+
+.container p {
+  color: #0ff;
+  font-weight: bold;
+}
+
+canvas {
+  border: 1px solid #0f0;
+  background: #000;
+}
+
+/* پیام جایزه */
+.container .prize {
+  color: #a6ff00;
+  font-weight: bold;
+}
+
+/* ====== صفحه خوشامد گالری نئونی ====== */
+.welcome-gallery {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.neon-brand {
+  color: #a6ff00;
+  text-shadow: 0 0 8px #a6ff00, 0 0 16px #0ff;
+}
+
+.welcome-gallery p {
+  color: #0ff;
+  max-width: 600px;
+  margin: 0 auto 30px;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  max-width: 800px;
+  margin: auto;
+}
+
+.gallery-card {
+  background: #111;
+  border: 1px solid #0ff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 12px #0ff;
+  transition: 0.3s ease;
+}
+
+.gallery-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 20px #a6ff00;
+}
+
+.gallery-card img {
+  height: 100px;
+  margin-bottom: 15px;
+}
+
+.gallery-card h3 {
+  color: #a6ff00;
+  margin-bottom: 10px;
+}
+
+.gallery-card p {
+  color: #ccc;
+  margin-bottom: 15px;
+}
+
+.gallery-card button {
+  background: transparent;
+  border: 1px solid #a6ff00;
+  color: #a6ff00;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.gallery-card button:hover {
+  background: #a6ff00;
+  color: #000;
+}
+
+/* ====== Zen Clicker Challenge ====== */
+.clicker-container {
+  background: #111;
+  border: 1px solid #0ff;
+  box-shadow: 0 0 15px #0ff;
+  border-radius: 10px;
+  padding: 30px;
+  max-width: 400px;
+  margin: auto;
+  text-align: center;
+}
+
+.clicker-container h1 {
+  color: #a6ff00;
+  text-shadow: 0 0 8px #a6ff00;
+  margin-bottom: 15px;
+}
+
+.clicker-container p {
+  color: #0ff;
+  font-size: 1.1rem;
+  margin: 10px 0;
+}
+
+.neon-btn {
+  background: transparent;
+  color: #a6ff00;
+  border: 1px solid #a6ff00;
+  border-radius: 5px;
+  padding: 10px 15px;
+  cursor: pointer;
+  margin: 8px;
+  transition: all 0.3s ease;
+}
+
+.neon-btn:hover {
+  background: #a6ff00;
+  color: #000;
+  box-shadow: 0 0 15px #a6ff00;
+}
+.game-container {
+  max-width: 100%;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+}
+
+.game-canvas {
+  display: block;
+  background: black;
+  border: 2px solid #444;
+}
+.container {
+  max-width: 100%;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+canvas {
+  display: block;
 }
